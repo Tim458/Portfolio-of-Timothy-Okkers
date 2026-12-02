@@ -1,0 +1,33 @@
+.typewriter {
+  display: inline-block;
+  width: 0;
+  max-width: 19ch;
+  overflow: hidden;
+  border-right: 2px solid currentColor;
+  font-family: monospace;
+  white-space: nowrap;
+  animation:
+    typewriter 2.4s steps(19, end) forwards,
+    typewriter-caret 0.75s step-end infinite;
+}
+
+@keyframes typewriter {
+  to {
+    width: 19ch;
+  }
+}
+
+@keyframes typewriter-caret {
+  50% {
+    border-color: transparent;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .typewriter {
+    width: auto;
+    max-width: none;
+    border-right: 0;
+    animation: none;
+  }
+}

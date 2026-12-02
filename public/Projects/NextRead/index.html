@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NextRead | Book Recommendations</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Discover your next favorite read</p>
+          <h1>NextRead</h1>
+          <p class="hero-copy">
+            Search books instantly with the Google Books API and find
+            recommendations that match your mood, genre, or curiosity.
+          </p>
+        </div>
+        <form id="search-form" class="search-form">
+          <input
+            id="query-input"
+            type="text"
+            placeholder="Try: sci-fi, poetry, coding, biography"
+            aria-label="Search books"
+          />
+          <button type="submit">Search</button>
+        </form>
+      </header>
+
+      <section class="genres" aria-label="Popular genres">
+        <button class="genre-btn" data-query="fantasy">Fantasy</button>
+        <button class="genre-btn" data-query="science fiction">Science Fiction</button>
+        <button class="genre-btn" data-query="self help">Self-Help</button>
+        <button class="genre-btn" data-query="biography">Biography</button>
+        <button class="genre-btn" data-query="mystery">Mystery</button>
+        <button class="genre-btn" data-query="history">History</button>
+        <button id="surprise-btn" class="genre-btn accent" type="button">
+          Surprise Me
+        </button>
+      </section>
+
+      <section class="results-section">
+        <div class="results-header">
+          <h2>Books to explore</h2>
+          <p id="status">Showing popular recommendations for you.</p>
+        </div>
+        <div id="results-grid" class="results-grid"></div>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

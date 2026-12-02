@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Habit Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="dashboard">
+        <header>
+            <h1>HabitPulse</h1>
+            <p>Track your daily wins and build consistency.</p>
+        </header>
+
+        <!-- Progress Section -->
+        <section class="progress-container">
+            <div class="progress-bar-wrapper">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+            <p id="progressText">0% Completed Today</p>
+        </section>
+
+        <!-- Action Form -->
+        <form id="habitForm" class="habit-form">
+            <input type="text" id="habitInput" placeholder="Enter a new habit..." required maxlength="40">
+            <button type="submit">Add Habit</button>
+        </form>
+
+        <!-- Habit List -->
+        <ul id="habitList" class="habit-list"></ul>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
