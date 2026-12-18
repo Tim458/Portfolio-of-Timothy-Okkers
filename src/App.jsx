@@ -68,7 +68,7 @@ function App() {
             <img
               className="w-full max-w-sm rounded-sm object-cover shadow-lg intersect-once intersect:motion-preset-blur-left motion-duration-2000"
               alt="portfolio-picture"
-              src='/file_0000000054e8820d86cbd5e9fdac425f.png'
+              src='images/file_0000000054e8820d86cbd5e9fdac425f.png'
             />
           </div>
 
