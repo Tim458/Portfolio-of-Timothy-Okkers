@@ -1,7 +1,7 @@
 import "./App.css";
 import ObserverProvider from "./ObserverProvider.tsx";
 import Card from "./Card.jsx";
-import portfolioPic from '../assets/images/file_0000000054e8820d86cbd5e9fdac425f.png';
+import portfolioPic from '..src/assets/images/file_0000000054e8820d86cbd5e9fdac425f.png';
 
 function App() {
   return (
