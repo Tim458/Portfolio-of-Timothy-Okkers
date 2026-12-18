@@ -1,7 +1,6 @@
 import "./App.css";
 import ObserverProvider from "./ObserverProvider.tsx";
 import Card from "./Card.jsx";
-import file_0000000054e8820d86cbd5e9fdac425f.png from "src/assets/images"
 
 function App() {
   return (
@@ -40,7 +39,7 @@ function App() {
               </a>
             </div>
             <a
-              href="/Projects/Task%20Manager/dist/src/app.jsx"
+              href="/Projects/Task%20Manager/dist/src/index.html"
               className="w-full max-w-xs sm:w-auto"
             >
               <Card
@@ -69,7 +68,7 @@ function App() {
             <img
               className="w-full max-w-sm rounded-sm object-cover shadow-lg intersect-once intersect:motion-preset-blur-left motion-duration-2000"
               alt="portfolio-picture"
-              src='file_0000000054e8820d86cbd5e9fdac425f.png'
+              src="src/assets/images/file_0000000054e8820d86cbd5e9fdac425f.png"
             />
           </div>
 
