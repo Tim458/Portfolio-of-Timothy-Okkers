@@ -40,7 +40,7 @@ function App() {
               </a>
             </div>
             <a
-              href="/Projects/Task%20Manager/dist/index.html"
+              href="/Projects/Task%20Manager/dist/app.jsx"
               className="w-full max-w-xs sm:w-auto"
             >
               <Card
