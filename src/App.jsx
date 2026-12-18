@@ -72,7 +72,7 @@ function App() {
             />
           </div>
 
-          <div className="mt-8 flex flex-wrap items-center justify-center gap-4 text-gray-50 intersect:motion-preset-blur-up-lg motion-duration-2500">
+          <div className="mt-8 flex flex-wrap items-center intersect-once justify-center gap-4 text-gray-50 intersect:motion-preset-blur-up-lg motion-duration-2500">
             <a
               href="mailto:timothyleookkers1@gmail.com"
               aria-label="Email Timothy"
