@@ -68,7 +68,7 @@ function App() {
             
               <img className="w-full max-w-sm rounded-sm object-cover shadow-lg intersect-once intersect:motion-preset-blur-left motion-duration-2000"
                src="..src/assets/images/file_0000000054e8820d86cbd5e9fdac425f.png" alt="portfolio-picture" />
-            />
+            
           </div>
 
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4 text-gray-50 intersect:motion-preset-blur-up-lg motion-duration-2500">
