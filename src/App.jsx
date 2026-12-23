@@ -16,7 +16,7 @@ function App() {
         </div>
 
         <div className="bg-gray-800 py-8 px-4 sm:px-6 lg:px-8">
-          <h2 className="text-2xl md:text-3xl italic text-red-50 font-light text-center sm:text-left intersect-once intersect:motion-preset-blur-right motion-duration-1500">
+          <h2 className="text-1xl md:text-3xl italic text-red-50 font-light text-center sm:text-left intersect-once intersect:motion-preset-blur-right motion-duration-1500">
             Personal projects
           </h2>
 
@@ -51,7 +51,7 @@ function App() {
         </div>
 
         <div className="bg-gray-800 py-8 px-4 sm:px-6 lg:px-8">
-          <h2 className="text-2xl md:text-3xl italic text-red-50 font-light text-center sm:text-left intersect-once intersect:motion-preset-blur-right motion-duration-1500">
+          <h2 className="text-1xl md:text-3xl italic text-red-50 font-light text-center sm:text-left intersect-once intersect:motion-preset-blur-right motion-duration-1500">
             A little bit about me
           </h2>
 
