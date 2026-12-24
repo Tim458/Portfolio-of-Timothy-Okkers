@@ -1,6 +1,7 @@
 import "./App.css";
 import ObserverProvider from "./ObserverProvider.tsx";
 import Card from "./Card.jsx";
+import portrait from "./assets/images/file_0000000054e8820d86cbd5e9fdac425f.png";
 
 function App() {
   return (
@@ -22,7 +23,7 @@ function App() {
 
           <div className="mt-8 flex flex-wrap justify-center gap-6 sm:gap-8 lg:gap-10">
             <a
-              href="/Projects/NextRead/index.html"
+              href="./Projects/NextRead/index.html"
               className="w-full max-w-xs sm:w-auto"
             >
               <Card
@@ -31,7 +32,7 @@ function App() {
               />
             </a>
             <div className="w-full max-w-xs sm:w-auto">
-              <a href="/Projects/Interactive%20Dashboard/index.html">
+              <a href="./Projects/Interactive%20Dashboard/index.html">
               <Card
                 title="Dashboard"
                 description="An interactive dashboard using HTML, CSS, and JavaScript to track habits and visualize progress."
@@ -39,7 +40,7 @@ function App() {
               </a>
             </div>
             <a
-              href="/Projects/Task%20Manager/index.html"
+              href="./Projects/Task%20Manager/index.html"
               className="w-full max-w-xs sm:w-auto"
             >
               <Card
@@ -65,10 +66,11 @@ function App() {
               innovative solutions and continuously improve my skills.
             </p>
 
-            
-              <img className="w-full max-w-sm rounded-sm object-cover shadow-lg intersect-once intersect:motion-preset-blur-left motion-duration-2000"
-               src="assets/images/file_0000000054e8820d86cbd5e9fdac425f.png" alt="portfolio-picture" />
-            
+            <img
+              className="w-full max-w-sm rounded-sm object-cover shadow-lg intersect-once intersect:motion-preset-blur-left motion-duration-2000"
+              src={portrait}
+              alt="portfolio-picture"
+            />
           </div>
 
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4 text-gray-50 intersect:motion-preset-blur-up-lg motion-duration-2500">
